@@ -394,6 +394,7 @@ mindmap
 | EgoThink: Egocentric Spatial Reasoning with Vision-Language Models | [arXiv](https://arxiv.org/abs/2309.13118) | `CVPR 2024` | [Code](https://github.com/egothink/egothink) |
 | Perspective-Aware Reasoning in Vision-Language Models | [arXiv](https://arxiv.org/abs/2310.05873) | `ICCV 2023` | [Code](https://github.com/perspective-reasoning/perspective-reasoning) |
 | 3ViewSense: Understanding 3D Scenes with Multiple Views | [arXiv](https://arxiv.org/abs/2309.00000) | `CVPR 2024` | [Code](https://github.com/3viewsense/3viewsense) |
+| [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) | `arXiv 2026` | [GitHub](https://github.com/neuroailab/psi-0.6) |
 
 ### Chain-of-Thought Spatial Reasoning
 
