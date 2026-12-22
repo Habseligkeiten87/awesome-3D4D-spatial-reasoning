@@ -183,6 +183,7 @@ mindmap
 | World Models | [arXiv](https://arxiv.org/abs/1803.10122) | `ICML 2018` | [Code](https://github.com/hardmaru/world-models) |
 | A Path Towards Autonomous Machine Intelligence | [arXiv](https://arxiv.org/abs/2206.15331) | `IJCAI 2022` | LeCun |
 | Principles of Systems | `1961` | Forrester J.W. | Classic |
+| [Zero-shot World Models Are Developmentally Efficient Learners](https://arxiv.org/abs/2604.10333) | `arXiv 2026` | [Code](https://github.com/awwkl/ZWM) |
 
 ---
 
